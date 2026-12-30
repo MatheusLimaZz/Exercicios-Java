@@ -1,0 +1,12 @@
+*.pdf
+*.class
+*.jar
+*.log
+/Loiane/
+/Uece/
+build/
+out/
+bin/
+.vscode/
+.idea/
+*.iml
